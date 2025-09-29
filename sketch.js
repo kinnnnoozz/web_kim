@@ -239,14 +239,14 @@ function createSlideShow() {
   gameTextBox.style('position', 'fixed');
   gameTextBox.style('background-color', 'black');
   gameTextBox.style('color', 'palegreen');
-  gameTextBox.style('top', '10%');
-  gameTextBox.style('left', 'calc(55%)');
-  gameTextBox.style('right', '5%');
+  gameTextBox.style('top', '15%');
+  gameTextBox.style('left', 'calc(62%)');
+  gameTextBox.style('right', '10%');
   gameTextBox.style('font-family', 'Courier New, monospace');
-  gameTextBox.style('font-size', '18px');
+  gameTextBox.style('font-size', '15px');
   gameTextBox.style('padding', '20px');
   gameTextBox.style('width', 'auto'); // 반응형 너비
-  gameTextBox.style('max-width', '600px'); // 최대 너비 제한
+  //gameTextBox.style('max-width', '500px'); // 최대 너비 제한
   gameTextBox.style('height', 'auto');
   //gameTextBox.style('overflow-x', 'auto');
   //gameTextBox.style('white-space', 'nowrap');
@@ -254,15 +254,14 @@ function createSlideShow() {
   gameTextBox.html('<b>kibo</b><br>' +
   '키네신 로봇, 퍼지 로봇, 설치형 게임<br><br>' +
   '&gt; 키보(2025)는 현실공간 속 움직이는 로봇들과 이것을 가상 공간에서 조작하려는 인간 사이의 물리적 충돌을 유발하는 설치형 게임 작업이다. 이 작업은 두 개의 공간으로 구성된다. <b>공간(1)</b>은 가상 게임을 할 수 있는 공간으로, 플레이어가 모니터와 조이스틱을 통해 3가지 캐릭터 중 하나를 선택해 아케이드 게임 <i>안티테제</i>를 진행한다. 동시에, <b>공간(2)</b>에 배치된 두 종류의 로봇 중 키네신 로봇은 이 조작에 따라 현실에서도 실시간으로 움직이며, 플레이어는 자신이 조작한 결과가 현실 공간에서 어떤 물리적 반응을 일으키고 있는지 인지하지 못한다. 이에 따라 현실공간에 위치한 사람들은 예측 불가능한 로봇의 행동에 의해 위협받고 제약받게 된다.<br><br>' + 
-  '<b>공간(2)</b>에는 진동하며 무작위로 움직이는 다수의 퍼지 로봇과, 세 개의 다리로 이루어진 조작 가능한 키네신 로봇 세 대가 배치된다. 제어 불가능한 퍼지 로봇들은 서로 얽히며 점차 영역을 확장해 공간을 복잡하게 만들고, 키네신 로봇의 이동 경로에도 간접적인 영향을 미친다. 반면 키네신 로봇은 조작이 가능하지만, 불안정한 구조 특성상 유연하고 ‘정상적으로’ 움직일 수 없다. 이처럼 불안정한 형태의 키네신 로봇은 조작에 겨우 맞춰 위험하게 공간을 휘저으며 이동하고, 그 과정에서 의도치 않게 인간을 위협한다.<br><br>' + 
-  '시간이 지날수록 로봇들의 움직임은 소모되는 전력과 관성의 영향으로 점차 정지하거나 고장나고 만다. 뒤집어진 채 발발대는 퍼지 로봇과 조인트 관절이 삐그덕 대는 키네신 로봇은 더이상 인간을 위협하거나 제지할 수 없게 되지만, 조작과 공간의 통제에서 벗어나 그자체로 움직인다. 기계의 오작동과 누설되는 전류는 ‘망가짐’을 이끌지만, 왜인지 그들은 자유로워 보인다.');
+  '<b>공간(2)</b>에는 진동하며 무작위로 움직이는 다수의 퍼지 로봇과, 세 개의 다리로 이루어진 조작 가능한 키네신 로봇 세 대가 배치된다. 제어 불가능한 퍼지 로봇들은 서로 얽히며 점차 영역을 확장해 공간을 복잡하게 만들고, 키네신 로봇의 이동 경로에도 간접적인 영향을 미친다. 반면 키네신 로봇은 조작이 가능하지만, 불안정한 구조 특성상 유연하고 ‘정상적으로’ 움직일 수 없다. 이처럼 불안정한 형태의 키네신 로봇은 조작에 겨우 맞춰 위험하게 공간을 휘저으며 이동하고, 그 과정에서 의도치 않게 인간을 위협한다.<br><br>');
   gameTextBox.parent(wrapperDiv);
 
   //슬라이드쇼
   frame = createDiv();
   frame.id("slideshow-frame");
   frame.style('width', '50vw');
-  frame.style('left', '5%');
+  frame.style('left', '20%');
   frame.style('max-width', '1000px');
   frame.style('height', '100%');
   frame.style('aspect-ratio', '5 / 3'); // 반응형 비율 유지
@@ -401,7 +400,7 @@ function showBlackOverlay() {
 
   let introText = createDiv("▶ 김영주의 작업은 작동의 주체와 반응하는 객체가 관계적이고 역동적인 과정 속에서 ‘서로 얽힘’을 통해 의미를 갖는 방식으로 전개된다. 그는 인간의 욕망과 가상 존재들을 대치시키며, 마치 서로를 먹고 먹히는 관계처럼 긴장감 있는, 자극적인 상황을 만들어낸다. 데이터 쪼가리로 만든 캐릭터들이 현실의 인간과 접속하기 위해 변수와 분기점을 설계하지만, 이 시도는 매번 그의 욕망과 물리적 조건에 부딪혀 실패하고 망가진다.<br><br>"+
    "<span class='glitch-text' data-text= ▶김영주는 실패의 반복 속에서, 무력한 존재들을 갈망하며 세상에 앞세운다.'>" +
-   "▶김영주는 실패의 반복 속에서, 무력한 존재들을 갈망하며 세상에 앞세운다.</span>"
+   "▶김영주는 실패의 반복 속에서, 추잡하고 무력한 존재들을 갈망하며 세상에 앞세운다.</span>"
   );
 
   
@@ -415,7 +414,7 @@ function showBlackOverlay() {
   introText.style('margin', '0 auto 60px auto');  
   introText.style('color', 'palegreen');
   introText.style('font-family', 'Courier New, monospace');
-  introText.style('font-size', '20px');
+  introText.style('font-size', '17px');
   introText.style('line-height', '1.6');
 
 
@@ -478,7 +477,7 @@ function showProject(logoPath) {
       imgElem?.style('border-radius', '0px');
     }
 
-    gameTextBox.style('top', '23%');
+    gameTextBox.style('top', '25%');
     
 
   } else if (logoPath === "logo2.png") {
